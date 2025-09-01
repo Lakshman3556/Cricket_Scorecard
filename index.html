@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Scoreboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="scoreboard">
+        <h1>Cricket Scoreboard</h1>
+        
+        <!-- Main Score Display -->
+        <div class="main-score">
+            <h2>Team Score: <span id="teamScore">0/0</span></h2>
+            <h3>Overs: <span id="overs">0.0</span></h3>
+        </div>
+
+        <!-- Batsmen Scores -->
+        <div class="batsmen">
+            <div id="rahulScore" class="batsman">Rahul: 0*</div>
+            <div id="rohitScore" class="batsman">Rohit: 0</div>
+        </div>
+
+        <!-- Run Buttons -->
+        <div class="controls">
+            <div class="run-buttons">
+                <button onclick="addRuns(0)">0 Run</button>
+                <button onclick="addRuns(1)">1 Run</button>
+                <button onclick="addRuns(2)">2 Runs</button>
+                <button onclick="addRuns(3)">3 Runs</button>
+                <button onclick="addRuns(4)">4 Runs</button>
+                <button onclick="addRuns(6)">6 Runs</button>
+            </div>
+
+            <!-- Extra Runs Buttons -->
+            <div class="extra-buttons">
+                <button onclick="wideRun()">Wide</button>
+                <button onclick="noball()">No Ball</button>
+                <button onclick="freeHit()">Free Hit</button>
+                <button onclick="bye()">Bye</button>
+                <button onclick="legBye()">Leg Bye</button>
+            </div>
+
+            <!-- Wicket Buttons -->
+            <div class="wicket-buttons">
+                <button onclick="wicket()">Wicket</button>
+                <button onclick="lbw()">LBW</button>
+            </div>
+
+            <!-- Control Buttons -->
+            <div class="control-buttons">
+                <button onclick="switchStriker()">Switch Striker</button>
+                <button onclick="resetGame()">Reset</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
